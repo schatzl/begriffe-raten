@@ -22,4 +22,4 @@ There is no build step. To run the game locally, serve the folder, for example w
 
 ## Publishing changes
 
-GitHub Pages serves the branch `main` from the repository root. After every change, raise the number of `CACHE` in `service-worker.js`, otherwise installed copies keep the old files.
+Every push to `main` publishes the game through `.github/workflows/deploy.yml` to https://schatzl.github.io/begriffe-raten/. After every change, raise the number of `CACHE` in `service-worker.js`, otherwise installed copies keep the old files.
