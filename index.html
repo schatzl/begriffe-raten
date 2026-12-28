@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Begriffe umschreiben</title>
+<meta name="description" content="Begriffe erklären, ohne die gesperrten Wörter zu nennen. Ein Ratespiel für Kinder und Erwachsene.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#00a38c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Umschreiben">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="start">
+<section id="home">
+  <button id="kids">Kinder</button>
+  <div>
+    <h1>Begriffe umschreiben</h1>
+    <p>Erkläre den Begriff, ohne ihn oder die gesperrten Wörter zu nennen. 60&nbsp;Sekunden pro Runde.</p>
+  </div>
+  <button id="adults">Erwachsene</button>
+</section>
+
+<section id="play" hidden>
+  <div id="top"><span id="count"></span><span id="sec">60</span></div>
+  <div id="track"><div id="bar"></div></div>
+  <button id="card">
+    <span id="back"><b id="bt"></b><span id="bs"></span></span>
+    <span id="face"><span id="word"></span><span id="no"></span><span id="hint">Antippen zum Verdecken</span></span>
+  </button>
+  <div id="acts"><button id="bad">Fehler</button><button id="skip">Weiter</button><button id="good">Richtig</button><button id="stop">Stopp</button></div>
+  <div id="held" hidden><button id="settle">Runde werten</button><button id="abort">Abbrechen</button></div>
+</section>
+
+<section id="end" hidden>
+  <h2 id="et">Zeit abgelaufen</h2>
+  <div id="score"><div><b id="ng">0</b>richtig</div><div><b id="nb">0</b>Fehler</div></div>
+  <p id="last"></p>
+  <button id="next">Nächste Runde</button>
+  <button id="change">Kinder oder Erwachsene wählen</button>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
